@@ -1,0 +1,12 @@
+com/chatting/app/server/ChatServer.class
+com/chatting/app/utils/MessageParser.class
+com/chatting/app/App.class
+com/chatting/app/server/ClientHandler.class
+com/chatting/app/models/Message.class
+com/chatting/app/models/MessageType.class
+com/chatting/app/client/ClientGUI.class
+com/chatting/app/server/ChatService.class
+com/chatting/app/client/ChatClient.class
+com/chatting/app/client/ClientReceiverThread.class
+com/chatting/app/models/User.class
+com/chatting/app/models/UserStatus.class
